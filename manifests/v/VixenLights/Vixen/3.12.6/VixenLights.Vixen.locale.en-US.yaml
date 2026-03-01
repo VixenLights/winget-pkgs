@@ -1,0 +1,28 @@
+# Created with YamlCreate.ps1 v2.7.1 $debug=NVS1.CRLF.5-1-26100-7705.Win32NT
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: VixenLights.Vixen
+PackageVersion: 3.12.6
+PackageLocale: en-US
+Publisher: VixenLights
+PublisherUrl: https://github.com/VixenLights
+PublisherSupportUrl: https://vixenlights.com
+# PrivacyUrl:
+# Author:
+PackageName: Vixen
+PackageUrl: https://vixenlights.com
+License: Proprietary
+LicenseUrl: https://github.com/VixenLights/Vixen?tab=License-1-ov-file#readme
+# Copyright:
+# CopyrightUrl:
+ShortDescription: Vixen is a full featured sequencer for producing animated light shows.
+Description: 'Old Variable: Vixen is a full featured sequencer for producing animated light shows. It provides all the software tools necessary to create and run an animated light show sequenced to music. It supports typical DIY controllers as well as DMX, traditional and pixel lighting. It runs on the Windows platform under .NET Core.'
+# Moniker:
+# Tags:
+# ReleaseNotes:
+ReleaseNotesUrl: https://github.com/VixenLights/Vixen/releases/tag/3.12u6
+# PurchaseUrl:
+# InstallationNotes:
+# Documentations:
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
